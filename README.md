@@ -1,6 +1,16 @@
-# Awesome-Search-Query-Language-Analytics
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Search Query Language and Analytics Ecosystem Banner" width="100%" />
+</p>
 
-## Top Search Query Language & Analytics Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🔍 Awesome Search Query Language & Analytics
+
+## 🚀 Top Search Query Language, Log Analytics & OLAP Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Pipe-Based Query Languages, SQL Dialects & Self-Hosted Analytics Engines*  
@@ -14,63 +24,63 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+## 📚 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
 
-- **[Elastic ES|QL](https://www.elastic.co/)**  
-  **Pipe-based query language for logs, metrics, and traces**—first-class query language in Elasticsearch, designed for unified analysis across signals [citation:10]. **Capabilities**: query, filter, and aggregate any ingested field even without explicit mapping ; **subqueries** for combining independent pipelines in one statement; **approximate queries** trade tiny aggregation precision for speed with confidence signals; **logical views** define reusable query logic; **JSON function extraction** pulls elements from raw `_source` without reindexing; **time-series support GA** with `rate`, `changes`, `cumulative`, `trange`, and `clamp` aggregations . **Best for**: Elastic users wanting a single pipe-based language across logs, metrics, and traces—accepting that several features (subqueries, approximate queries) are technical preview .
+The search query language, log analytics, and cloud OLAP market exceeds **$35B+ annually**, driven by explosive growth in telemetry, observability, and real-time analytics workloads. The sector is **moderately fragmented**, split between specialized observability platforms (Splunk, Datadog, Elastic, Honeycomb) and cloud data warehouses/OLAP engines (BigQuery, Snowflake, Databricks, ClickHouse), with strong open-source foundations at the query-engine layer.
 
-- **[Splunk SPL](https://www.splunk.com/)**  
-  **Splunk Search Processing Language (SPL)**—pipe-delimited command sequence starting with `search`, then filtering, extracting, calculating, and aggregating events [citation:2][citation:11]. **Core model**: events from an index flow through commands connected by `|`; each command refines or transforms the data [citation:11]. **Search capabilities**: keywords, quoted phrases, Boolean expressions, wildcards, field name/value pairs, comparison operators; time range specification with relative time [citation:2]. **Commands**: `parse` for field extraction, `count`, `sum`, `avg`, `top`, `timeslice`, `transpose` [citation:4]. **Best for**: Splunk customers wanting the mature, pipe-based query language with broad command coverage—accepting Splunk's ecosystem lock-in and pricing.
+## ☁️ SaaS/Hosted Platforms
 
-- **[Datadog Log Query](https://www.datadoghq.com/)**  
-  **Key:value and full-text log search** with **natural language query (NLQ)** support—describe what you want in plain English and Datadog converts it to a structured query . **Log Workspaces**: query logs using **SQL or Bits AI-powered natural language**, join and transform datasets, and correlate with other telemetry types [citation:3]. **Transformation cells**: extract values at query time using custom grok rules, aggregate, filter, join, and calculate [citation:3]. **Best for**: Datadog customers wanting SQL and natural-language access to log data—accepting that Log Workspaces is a newer capability for deeper log analysis [citation:3].
+| Platform | Query Model & Key Capabilities | Best For | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **[Google BigQuery](https://cloud.google.com/bigquery)** | Serverless data warehouse with ANSI SQL:2011; separates storage from compute; BI Engine, Looker, and BigQuery ML. | GCP-native teams wanting serverless SQL with built-in ML and BI. | `$6.25/TiB` scanned (on-demand) | `10 GiB` storage + `1 TiB` queries/mo (Sandbox: no CC) | `$40B+` Google Cloud ARR (Alphabet) |
+| **[Splunk SPL](https://www.splunk.com/)** | Pipe-delimited Search Processing Language (`search`, `parse`, `count`, `timeslice`, `transpose`) over indexed events. | Enterprises wanting a mature pipe-based query language with broad command coverage. | `$15/host/mo` (Observability) / Custom Cloud quote | `14-day` free trial (`5 GB/day`, no CC required) | `$4.2B` ARR (`$28B` Cisco acquisition) |
+| **[Databricks SQL](https://www.databricks.com/)** | ANSI SQL with Delta Lake extensions directly on the lakehouse; AI-assisted SQL editor, BI dashboards, metric views. | Databricks teams wanting SQL on lakehouse data with integrated BI and ETL. | `$0.22/DBU` (Classic) / `$0.70/DBU` (Serverless) | `14-day` free trial with workspace & SQL compute | `$62B` valuation (`~$3B` ARR) |
+| **[Snowflake](https://www.snowflake.com/)** | Cloud data warehouse with rich SQL, window functions, semi-structured data, Cortex AISQL, and Snowpark ML. | Enterprises wanting a mature SQL warehouse with AI features. | `$2.00/credit` (Standard) + `$23/TB/mo` storage | `30-day` free trial (`$400` credits, no CC required) | `$50B+` market cap (`~$3.6B` ARR) |
+| **[Datadog Log Query](https://www.datadoghq.com/)** | Key:value and full-text log search with Bits AI natural-language queries and SQL in Log Workspaces. | Datadog customers wanting SQL and natural-language access to log data. | `$0.10/GB` ingested + `$1.06/M` events indexed | `14-day` free trial (Infra free tier: `5` hosts, `1-day` metrics) | `$40B+` market cap (`~$2.7B` ARR) |
+| **[Elastic ES\|QL](https://www.elastic.co/)** | Pipe-based query language for logs, metrics, and traces; subqueries, approximate queries, logical views, JSON extraction. | Elastic users wanting a single pipe-based language across all telemetry signals. | `$99/mo` (Hosted Standard) / `$0.35/GB` (Serverless) | `14-day` free trial (`8 GB` RAM, `240 GB` storage or `3` Serverless projects) | `$10B+` market cap (`~$1.4B` ARR) |
+| **[Algolia](https://www.algolia.com/)** | Search and discovery API with typo tolerance, faceting, and relevance tuning via API parameters. | Product teams needing low-latency, typo-tolerant search-as-a-service. | `$0/mo` base (pay-as-you-go above free tier) | `10,000` search requests/mo, `50,000` records, `1 GB` index | `$2.25B` valuation |
+| **[ClickHouse Cloud](https://clickhouse.com/)** | Columnar OLAP database with vectorized SQL, PRQL, and KQL; aggressive pruning for petabyte-scale analytics. | Teams wanting high-performance SQL analytics on petabyte-scale data. | `$66+/mo` (Basic tier, usage-based) | `30-day` free trial (`$300` credits) | `$2B+` valuation |
+| **[Sumo Logic](https://www.sumologic.com/)** | Pipe-based Search Query Language (`parse`, `keyvalue`, `JSON`, `LogReduce` clustering) for log analytics. | Teams wanting pipe-based log analytics with broad operator coverage. | `$0.15/credit` (Essentials) / `~$3.14/TB` scanned | `20` daily credits, `3` users, `7-day` retention (`30-day` full trial) | `$1.7B` acquisition (`~$300M+` ARR) |
+| **[Honeycomb Query Builder](https://www.honeycomb.io/)** | Clause-based query model (`SELECT`, `WHERE`, `GROUP BY`, `HAVING`) with trace-aware relational prefixes (`root.`, `parent.`, `any.`). | Teams wanting high-cardinality event analysis with trace-aware relational queries. | `$150/mo` (Pro, `50M` events/mo) | `20M` events/mo, `100M` metric data points, unlimited users | `$400M+` valuation (`~$50M+` est. ARR) |
 
-- **[Sumo Logic](https://www.sumologic.com/)**  
-  **Search Query Language with pipe operators**—keywords, Boolean expressions, wildcards; `parse` for field extraction, `count`, `sum`, `avg`, `top`, `timeslice`, `transpose` [citation:4]. **Operators**: `keyvalue`, `JSON`, `xml` for structured extraction; `accum`, `diff`, `filter`, `format`, `if`, `join` [citation:13]. **LogReduce** clustering algorithm for pattern discovery in error/exception incidents [citation:4]. **Best for**: Sumo Logic customers wanting pipe-based log analytics with broad operator coverage—accepting credit-based Flex pricing.
+## 🛠️ Open-Source GitHub Projects
 
-- **[Honeycomb Query Builder](https://www.honeycomb.io/)**  
-  **Clause-based query model**—up to six clauses: `SELECT` (calculation and visualization), `WHERE` (filter), `GROUP BY`, `LIMIT`, `HAVING` [citation:5]. **Relational fields**: `root.`, `parent.`, `child.`, `any.`, `any2.`, `any3.` prefixes let you query spans based on their relationship within a trace—pull attributes from parent, child, or sibling spans into one query [citation:5][citation:14]. **Example**: `WHERE error exists AND any.name = getDiscounts AND root.name = /cart/checkout` finds errors where any span in the trace is named getDiscounts and the root span is /cart/checkout [citation:5]. **Best for**: teams wanting high-cardinality event analysis with trace-aware relational queries—accepting Honeycomb's event-based pricing.
+- **[Elasticsearch](https://github.com/elastic/elasticsearch)** [![GitHub stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
+  **Distributed search and analytics engine**—the open-source core beneath Elastic ES|QL. **Query languages**: DSL (JSON-based), ES|QL (pipe-based), EQL (event query language for security), and SQL. **Best for**: teams wanting a proven search and analytics engine with unified pipe-based querying.
 
-- **[ClickHouse Cloud](https://clickhouse.com/)**  
-  **Columnar OLAP database with SQL dialect**—`GROUP BY`, `ORDER BY`, subqueries in `FROM`, `JOIN`, `IN`, window functions, scalar subqueries [citation:15]. **Architecture**: vectorized query execution with optional code compilation; storage layer combines LSM-tree format with background aggregation and archiving; aggressive pruning avoids evaluating irrelevant data [citation:6]. **Query languages**: SQL, PRQL, Kusto's KQL [citation:6]. **Best for**: teams wanting high-performance SQL analytics on petabyte-scale data—accepting operational ownership of the cluster.
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+  **Columnar OLAP database**—the Apache 2.0 engine beneath ClickHouse Cloud with vectorized execution, aggressive pruning, and support for SQL, PRQL, and Kusto KQL. **Best for**: teams wanting high-performance analytical SQL on petabyte-scale data.
 
-- **[Snowflake](https://www.snowflake.com/)**  
-  **Cloud data warehouse with rich SQL**—window functions, common table expressions, complex joins, semi-structured data functions, geospatial analysis, time-series functions [citation:7]. **AI capabilities**: Cortex AISQL for multimodal analysis; LLM-powered conversational assistant; Snowpark ML for building models in Python [citation:7]. **Performance**: **2.0× faster** with Gen 2 standard warehouses [citation:7]. **Best for**: enterprises wanting a mature SQL warehouse with AI features—accepting credit-based consumption pricing.
+- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
+  **Horizontally scalable log aggregation system**—inspired by Prometheus, using **LogQL** (a PromQL-like pipe-based query language) to filter and aggregate logs without full-text indexing. **Best for**: Kubernetes and cloud-native teams wanting cost-effective log analytics integrated with Grafana.
 
-- **[Databricks SQL](https://www.databricks.com/)**  
-  **ANSI SQL with Delta Lake extensions**—runs directly on the data lake without moving data [citation:8]. **Interfaces**: SQL editor with AI assistance, notebooks (SQL + Python/Scala/R), jobs, AI/BI dashboards, metric views (semantic layer), alerts, ETL (streaming tables and materialized views), REST API [citation:8]. **Optimization**: query history, query profile, query performance insights [citation:8]. **Best for**: Databricks customers wanting SQL on lakehouse data with integrated BI and ETL—accepting DBU-based pricing.
+- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
+  **Cloud-native observability platform**—written in Rust, supporting SQL and full-text search over logs, metrics, and traces with S3-compatible object storage. **Best for**: teams seeking a lightweight, low-cost Elasticsearch/Splunk alternative.
 
-- **[Google BigQuery](https://cloud.google.com/bigquery)**  
-  **Serverless data warehouse with ANSI SQL:2011**—joins, nested and repeated fields, analytic and aggregate functions, multi-statement queries, geospatial functions [citation:9]. **Architecture**: separates storage (columnar, ACID, auto-replicated) from compute (dynamically allocated) [citation:9]. **Integrations**: BI Engine, Looker Studio, Looker, Google Sheets, Tableau, Power BI; BigQuery ML for predictive analytics [citation:9]. **Best for**: GCP-native teams wanting serverless SQL with built-in ML and BI—accepting on-demand or capacity-based pricing.
+- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+  **Community-driven Apache-2.0 search and analytics suite**—forked from Elasticsearch 7.10.2 under the Linux Foundation, supporting SQL and **PPL (Piped Processing Language)**. **Best for**: teams wanting a permissively licensed search engine with pipe-based and SQL query support.
 
-- **[Algolia](https://www.algolia.com/)**  
-  **Search and discovery API**—not a query language in the SQL/pipe sense; provides search-as-a-service with typo tolerance, faceting, and relevance tuning via API parameters.
+- **[Quickwit](https://github.com/quickwit-oss/quickwit)** [![GitHub stars](https://img.shields.io/github/stars/quickwit-oss/quickwit?style=social&color=white)](https://github.com/quickwit-oss/quickwit/stargazers)  
+  **Cloud-native search engine**—built in Rust on Tantivy, designed for sub-second full-text and SQL/analytics queries directly on object storage (S3, GCS, Azure). **Best for**: teams wanting stateless, decoupled search over massive log and trace archives.
 
-## Open-Source GitHub Projects
+- **[Apache Lucene](https://github.com/apache/lucene)** [![GitHub stars](https://img.shields.io/github/stars/apache/lucene?style=social&color=white)](https://github.com/apache/lucene/stargazers)  
+  **Java search library**—the high-performance indexing and search core beneath Elasticsearch, OpenSearch, and Solr. **Best for**: Java developers wanting to embed full-text and vector search directly into applications.
 
-- **[ClickHouse (open source)](https://github.com/ClickHouse/ClickHouse)**  
-  **Columnar OLAP database**—the open-source engine beneath ClickHouse Cloud, Apache 2.0 [citation:6][citation:15]. **SQL dialect**: feature-rich with nested data types, aggregation, and window functions; supports PRQL and Kusto KQL [citation:6]. **Vectorized execution**: similar to MonetDB/X100 with opportunistic code compilation [citation:6]. **Best for**: teams wanting high-performance analytical SQL on their own infrastructure—accepting operational ownership of the cluster.
-
-- **[Elasticsearch (open source)](https://github.com/elastic/elasticsearch)**  
-  **Distributed search and analytics engine**—the open-source core beneath Elastic ES|QL [citation:10]. **Query languages**: DSL (JSON-based), ES|QL (pipe-based), EQL (event query language for security), SQL . **Capabilities**: full-text search, vector search, aggregations, time-series (TSDB) [citation:10]. **Best for**: teams wanting a proven open-source search and analytics engine—accepting that ES|QL features like subqueries and approximate queries are technical preview .
-
-- **[Apache Lucene](https://github.com/apache/lucene)**  
-  **Java search library**—the indexing and search core beneath Elasticsearch and Solr. **Capabilities**: full-text search, vector search, faceting, highlighting. **Best for**: Java developers wanting to embed search capabilities without a full platform.
-
-### Additional Strong Open-Source Options
-
-- **OpenSearch** — Community-driven, Apache-2.0 search and analytics suite—forked from Elasticsearch 7.10.2 under the Linux Foundation. **Best for**: teams wanting a permissively licensed search engine with SQL and PPL (Piped Processing Language) support.
-- **Apache Solr** — Open-source search platform built on Lucene—provides faceted search, hit highlighting, and rich document handling. **Best for**: teams wanting a mature search platform with a strong administrative UI.
+- **[Apache Solr](https://github.com/apache/solr)** [![GitHub stars](https://img.shields.io/github/stars/apache/solr?style=social&color=white)](https://github.com/apache/solr/stargazers)  
+  **Open-source enterprise search platform**—built on Apache Lucene with faceted search, hit highlighting, and rich document handling. **Best for**: teams wanting a mature search platform with a strong administrative UI.
 
 **Frameworks for building custom systems**: For **pipe-based querying across logs, metrics, and traces**, **Elastic ES|QL** provides subqueries, approximate queries, and time-series aggregations—accepting that several features are technical preview . For **columnar SQL analytics on petabyte-scale data**, **ClickHouse** delivers vectorized execution and a feature-rich SQL dialect [citation:6][citation:15]. For **trace-aware relational queries**, **Honeycomb Query Builder** provides `root.`, `parent.`, `child.`, and `any.` prefixes to pull attributes across spans [citation:5][citation:14]. For **ANSI SQL on lakehouse data**, **Databricks SQL** runs directly on Delta Lake without moving data [citation:8]. **No open-source project matches Splunk SPL's mature command ecosystem** or **Datadog's natural-language query translation**—those are commercial platform capabilities [citation:2].
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
@@ -79,7 +89,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 Star the repo if you find it useful!
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - **Query languages are not interchangeable**: **Splunk SPL** is a pipe-delimited command sequence starting with `search` [citation:2][citation:11]. **Elastic ES|QL** is a pipe-based language designed for unified logs, metrics, and traces [citation:10]. **Honeycomb Query Builder** uses six clauses (`SELECT`, `WHERE`, `GROUP BY`, `LIMIT`, `HAVING`) with relational prefixes [citation:5]. **ClickHouse** uses a SQL dialect with vectorized execution [citation:6][citation:15]. These solve different problems and are not portable between platforms.
@@ -89,6 +99,16 @@ Star the repo if you find it useful!
 - **Splunk SPL and Sumo Logic have similar pipe-based models**: Both use `|` to chain commands, with `parse`, `count`, `sum`, `avg`, `top`, and `timeslice` operators [citation:4]. They are **not syntax-compatible**—migrating queries between platforms requires rewriting.
 
 ---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Search-Query-Language-Analytics&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Search-Query-Language-Analytics&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Search Query Language & Analytics**! If you found this curated guide helpful, please **star ⭐, fork 🍴, and share 📢** this repository with your team.
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/ishandutta2007)
 
 **Made for data analysts, SREs, and platform teams evaluating search query language and analytics infrastructure.**  
 Let's make query language choices more open, dialect-aware, and honestly scoped.
