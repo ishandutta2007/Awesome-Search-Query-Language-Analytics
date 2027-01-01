@@ -54,28 +54,28 @@ The search query language, log analytics, and cloud OLAP market exceeds **$35B+ 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Elasticsearch](https://github.com/elastic/elasticsearch)** [![GitHub stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
+- **[Elasticsearch](https://github.com/elastic/elasticsearch)** [![GitHub_Stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
   **Distributed search and analytics engine**—the open-source core beneath Elastic ES|QL. **Query languages**: DSL (JSON-based), ES|QL (pipe-based), EQL (event query language for security), and SQL. **Best for**: teams wanting a proven search and analytics engine with unified pipe-based querying.
 
-- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   **Columnar OLAP database**—the Apache 2.0 engine beneath ClickHouse Cloud with vectorized execution, aggressive pruning, and support for SQL, PRQL, and Kusto KQL. **Best for**: teams wanting high-performance analytical SQL on petabyte-scale data.
 
-- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
+- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
   **Horizontally scalable log aggregation system**—inspired by Prometheus, using **LogQL** (a PromQL-like pipe-based query language) to filter and aggregate logs without full-text indexing. **Best for**: Kubernetes and cloud-native teams wanting cost-effective log analytics integrated with Grafana.
 
-- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
+- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub_Stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
   **Cloud-native observability platform**—written in Rust, supporting SQL and full-text search over logs, metrics, and traces with S3-compatible object storage. **Best for**: teams seeking a lightweight, low-cost Elasticsearch/Splunk alternative.
 
-- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
   **Community-driven Apache-2.0 search and analytics suite**—forked from Elasticsearch 7.10.2 under the Linux Foundation, supporting SQL and **PPL (Piped Processing Language)**. **Best for**: teams wanting a permissively licensed search engine with pipe-based and SQL query support.
 
-- **[Quickwit](https://github.com/quickwit-oss/quickwit)** [![GitHub stars](https://img.shields.io/github/stars/quickwit-oss/quickwit?style=social&color=white)](https://github.com/quickwit-oss/quickwit/stargazers)  
+- **[Quickwit](https://github.com/quickwit-oss/quickwit)** [![GitHub_Stars](https://img.shields.io/github/stars/quickwit-oss/quickwit?style=social&color=white)](https://github.com/quickwit-oss/quickwit/stargazers)  
   **Cloud-native search engine**—built in Rust on Tantivy, designed for sub-second full-text and SQL/analytics queries directly on object storage (S3, GCS, Azure). **Best for**: teams wanting stateless, decoupled search over massive log and trace archives.
 
-- **[Apache Lucene](https://github.com/apache/lucene)** [![GitHub stars](https://img.shields.io/github/stars/apache/lucene?style=social&color=white)](https://github.com/apache/lucene/stargazers)  
+- **[Apache Lucene](https://github.com/apache/lucene)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/lucene?style=social&color=white)](https://github.com/apache/lucene/stargazers)  
   **Java search library**—the high-performance indexing and search core beneath Elasticsearch, OpenSearch, and Solr. **Best for**: Java developers wanting to embed full-text and vector search directly into applications.
 
-- **[Apache Solr](https://github.com/apache/solr)** [![GitHub stars](https://img.shields.io/github/stars/apache/solr?style=social&color=white)](https://github.com/apache/solr/stargazers)  
+- **[Apache Solr](https://github.com/apache/solr)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/solr?style=social&color=white)](https://github.com/apache/solr/stargazers)  
   **Open-source enterprise search platform**—built on Apache Lucene with faceted search, hit highlighting, and rich document handling. **Best for**: teams wanting a mature search platform with a strong administrative UI.
 
 **Frameworks for building custom systems**: For **pipe-based querying across logs, metrics, and traces**, **Elastic ES|QL** provides subqueries, approximate queries, and time-series aggregations—accepting that several features are technical preview . For **columnar SQL analytics on petabyte-scale data**, **ClickHouse** delivers vectorized execution and a feature-rich SQL dialect [citation:6][citation:15]. For **trace-aware relational queries**, **Honeycomb Query Builder** provides `root.`, `parent.`, `child.`, and `any.` prefixes to pull attributes across spans [citation:5][citation:14]. For **ANSI SQL on lakehouse data**, **Databricks SQL** runs directly on Delta Lake without moving data [citation:8]. **No open-source project matches Splunk SPL's mature command ecosystem** or **Datadog's natural-language query translation**—those are commercial platform capabilities [citation:2].
@@ -112,3 +112,12 @@ Thank you for exploring **Awesome Search Query Language & Analytics**! If you fo
 
 **Made for data analysts, SREs, and platform teams evaluating search query language and analytics infrastructure.**  
 Let's make query language choices more open, dialect-aware, and honestly scoped.
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Search-Query-Language-Analytics&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Search-Query-Language-Analytics_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Search-Query-Language-Analytics_growth.svg">
+  </picture>
+</a>
