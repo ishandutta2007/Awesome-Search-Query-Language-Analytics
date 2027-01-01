@@ -1,6 +1,6 @@
 # Awesome-Search-Query-Language-Analytics
 
-# Top Search Query Language & Analytics Ecosystem
+## Top Search Query Language & Analytics Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Pipe-Based Query Languages, SQL Dialects & Self-Hosted Analytics Engines*  
